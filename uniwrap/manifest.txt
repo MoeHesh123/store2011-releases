@@ -1,9 +1,9 @@
 Product=Uni Wrap ERP System
-Version=1.2.24
-Published=2026-12-08
+Version=1.2.25
+Published=2026-12-09
 Notes=
 File=RKLib.ExportData.dll|20480|6e1e15398ee67ee4567f822a0de100e63c414a0f7bd12493575cc78c34463e8f
 File=skincrafter.net-vs2005.dll|876544|dabec47467397f56a3371aa781d1e8173fe782c4b66d92373198ea64d993e664
-File=Uni Wrap ERP System.exe|20937216|04854025929df630b93225bfca2923f991643058c4336eb1800e89c29afb8c5b
+File=Uni Wrap ERP System.exe|20947456|bb5268b55e2fbe7300c9c7cd4c5ac8445e7b4a2ef473cbe95903832b5f74e7ff
 File=Uni Wrap ERP System.exe.config|2243|328d859ffd1929254aafcfa599eeec6663b3bb111d88920d5f4d72be5cdecab9
-File=UniWrapUpdater.exe|173056|c1151332d990b73008eb82bea39fa67ccd661288d82f4ec911f37d72f0ae5306
+File=UniWrapUpdater.exe|173056|f731e265de9b9f91581b33ff40ee2025070a66f1da65dd07481484deb102d7a0
